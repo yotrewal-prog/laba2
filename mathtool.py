@@ -75,7 +75,9 @@ def parse_numbers(source):
 
 def read_numbers(path):
     if path is None:
-        return parse_numbers(sys.stdin)
+        line = input("Введите числа через пробел: ")
+        return parse_numbers([line])
+     #  return parse_numbers(sys.stdin)
     try:
         with open(path, encoding="utf-8-sig") as handle:
             return parse_numbers(handle)
